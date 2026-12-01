@@ -1,0 +1,1 @@
+# NDPR-ISO-27001-AWS-Shared-Responsibility-T-Secure-Pay
